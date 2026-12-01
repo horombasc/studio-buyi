@@ -1,0 +1,36 @@
+/* Studio Buyi styles
+   Full stylesheet from the preview is ready for use.
+*/
+:root{--black:#111;--cream:#f7f3ed;--gold:#c9a45c;--muted:#777}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{font-family:Inter,Arial,sans-serif;background:var(--cream);color:var(--black);line-height:1.5}
+a{text-decoration:none;color:inherit}
+.header{height:68px;display:flex;align-items:center;justify-content:space-between;padding:0 20px;position:sticky;top:0;background:#f7f3edf2;backdrop-filter:blur(12px);z-index:3;border-bottom:1px solid #ddd}
+.logo{font-size:21px;font-weight:800}.logo span{color:var(--gold)}
+.book{background:#111;color:#fff;padding:9px 18px;border-radius:999px;font-weight:700;font-size:14px}
+.hero{padding-bottom:50px}.hero-photo{height:390px;background:linear-gradient(135deg,#8f6b50,#2c201b 55%,#c9a45c);display:flex;align-items:end;padding:28px;color:#fff}
+.photo-label{font-size:12px;letter-spacing:2px;font-weight:800}.hero-content{padding:35px 22px}
+.eyebrow,.label{font-size:11px;letter-spacing:2px;font-weight:800;color:var(--gold);display:block;margin-bottom:14px}
+h1{font-size:47px;line-height:.95;letter-spacing:-3px;margin:0}h1 span,h2 span{color:var(--gold)}
+.hero p{color:#5f5b56;margin:20px 0;max-width:520px}.buttons{display:flex;flex-direction:column;gap:11px}
+.btn{min-height:52px;display:flex;align-items:center;justify-content:center;border-radius:999px;font-weight:800;padding:0 22px}
+.primary{background:#111;color:#fff}.secondary{border:1px solid #111}
+.section{padding:70px 22px}.dark{background:#111;color:#fff}.dark p{color:#aaa}
+h2{font-size:39px;line-height:1;letter-spacing:-1.5px;margin:0}
+.benefits{display:grid;gap:28px;margin-top:38px}.benefit{border-top:1px solid #333;padding-top:20px}
+.benefit b{color:var(--gold);font-size:12px}.benefit h3{margin:8px 0 3px}.benefit p{font-size:14px;margin:0}
+.services p{color:var(--muted)}.cards{display:grid;gap:15px;margin-top:30px}
+.card{background:#fff;border-radius:17px;overflow:hidden;border:1px solid #e3dfd9}
+.style-photo{height:230px;background:linear-gradient(135deg,#d2b094,#5b3b2b);display:flex;align-items:end;padding:18px;color:#fff}
+.style-photo small{font-weight:800;letter-spacing:1px}.card-body{padding:17px}.card-body h3{margin:0}
+.card-body p{font-size:13px;margin:4px 0 0}.mobile{background:#191919;color:#fff;padding:72px 22px}.mobile p{color:#aaa}
+.mobile .btn{margin-top:25px}.gallery{display:grid;grid-template-columns:1fr 1fr;gap:7px;margin-top:28px}
+.gallery div{height:230px;border-radius:7px;background:linear-gradient(145deg,#b88665,#32241f)}
+.booking{background:var(--gold);padding:22px 18px}.booking-card{background:#111;color:#fff;border-radius:21px;padding:35px 22px}
+.booking-card p{color:#aaa;margin-top:18px}.wa{background:#fff;color:#111;border-radius:999px;padding:15px 18px;display:flex;justify-content:space-between;font-weight:800;margin-top:25px}
+.location p{color:var(--muted);margin-top:18px}.location-box{border:1px dashed #aaa;padding:18px;border-radius:12px;text-align:center;font-weight:800;margin-top:20px}
+.social{background:#111;color:#fff;text-align:center;padding:58px 22px}.social p{color:#aaa}.fb{display:inline-flex;border:1px solid #555;border-radius:999px;padding:13px 22px;font-weight:800;margin-top:12px}
+footer{background:#0b0b0b;color:#777;text-align:center;padding:35px 22px;font-size:12px}.footer-logo{color:#fff;font-size:21px;font-weight:800}
+.float{position:fixed;right:16px;bottom:16px;background:#25d366;color:#fff;padding:13px 18px;border-radius:999px;font-size:13px;font-weight:900;z-index:5;box-shadow:0 8px 25px #0004}
+@media(min-width:700px){.hero{display:grid;grid-template-columns:1fr 1fr}.hero-photo{height:700px;order:2}.hero-content{display:flex;flex-direction:column;justify-content:center;padding:60px}.buttons{flex-direction:row}.cards{grid-template-columns:repeat(3,1fr)}.benefits{grid-template-columns:repeat(3,1fr)}.section,.mobile{padding:100px 60px}}
